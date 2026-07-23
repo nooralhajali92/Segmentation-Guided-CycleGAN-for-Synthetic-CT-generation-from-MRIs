@@ -1,0 +1,46 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.env
+.venv/
+venv/
+ENV/
+
+# Node / frontend artifacts
+node_modules/
+npm-debug.log*
+
+# Uploaded and generated runtime files
+uploads/
+temp_*.png
+temp_*.jpg
+temp_*.jpeg
+output/
+public/uploads/
+
+# Model weights and large checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Logs and local data
+*.log
+*.sqlite3
+best_metrics_log.txt
+metrics_log.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+*.Identifier
+
+# Dataset folders
+datasets/
+
+# Keep only source code and UI assets in git
+!public/img/
+!assets/
+!public/*.html
