@@ -1,11 +1,8 @@
 # Syntho-Scan
-
-A lightweight web app plus FastAPI inference service for the SynthRAD 2023 medical image translation workflow.
-
-## Purpose
-- Keep the website UI and API in a clean, GitHub-friendly repository layout.
-- Use the public SynthRAD 2023 dataset source as the training and inference data reference.
-- Serve the frontend through Express and the model inference through FastAPI.
+A segmentation-guided CycleGAN framework that generates accurate synthetic CTs from MRIs to eliminate patient radiation exposure. 
+By aligning target and generated segmentation maps using a Universal Segmentation Model, the approach overcomes scan misalignments
+and significantly outperforms baseline synthesis accuracy.
+Linked with a lightweight web app plus FastAPI inference service for the SynthRAD 2023 medical image translation workflow.
 
 ## Dataset source
 The project is intended to work with the public SynthRAD 2023 challenge data:
@@ -45,19 +42,11 @@ Then open the UI at:
 - http://localhost:3000/
 
 ## Notes
-- The current backend expects trained generator checkpoints such as `no_seg_best_netG_A2B.pth` and `no_seg_best_netG_B2A.pth` to exist in the repo root.
-- Generated uploads and temporary images should remain untracked in Git.
+The current backend expects trained generator checkpoints such as `no_seg_best_netG_A2B.pth` and `no_seg_best_netG_B2A.pth` to exist in the repo root.
 
-## GitHub publishing
-Once you have a repository remote ready, run:
-```bash
-git init
-git add .
-git commit -m "Initial cleanup and project structure"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
 
 ## Acknowledgments
 This project builds on the CycleGAN-style training and inference workflow used for the medical image translation task, with the SynthRAD dataset as the intended data source.
+Many thanks to my supervising professor Dr.Tariq Bdair, and partners Leen Daqqa & Hamza Siam 
+The link to the full publication explaining our approach is : https://ieeexplore.ieee.org/document/10989376
+
